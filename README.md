@@ -1,9 +1,9 @@
-# PeakDay legal pages
+# PeakDay legal
 
-Public Privacy Policy, Terms of Use and Support pages for the PeakDay iOS app, served with GitHub Pages:
+Privacy Policy, Terms of Use and Support for the PeakDay iOS app.
 
-- https://hariom-hp.github.io/peakday-legal/privacy.html
-- https://hariom-hp.github.io/peakday-legal/terms.html
-- https://hariom-hp.github.io/peakday-legal/support.html
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Use](TERMS.md)
+- [Support](SUPPORT.md)
 
-For app support, open an issue in this repository.
+For app support, [open an issue](https://github.com/hariom-hp/peakday-legal/issues/new).
