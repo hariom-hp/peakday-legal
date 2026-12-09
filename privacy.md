@@ -22,7 +22,7 @@ PeakDay Pro subscriptions are handled by Apple. We receive no payment details. [
 
 ### 4. Export and deletion
 
-Export everything as CSV in Me → Settings → Export all data. Delete everything with Me → Reset everything, or by deleting the app.
+Export everything as CSV in Me → Settings → Export all data. Delete everything with Me → Reset everything, or by deleting the app. Your data stays on your iPhone until you reset it or delete the app. Like other app data, it is included in your own iPhone backups (iCloud or computer), which we can't access.
 
 ### 5. Health information
 
